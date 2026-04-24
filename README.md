@@ -7,7 +7,7 @@ not differentiate between high and low risk borrowers.
 
 ## Dataset
 - 10,345 transactions | 17 variables | 6 countries
-- Source: Kaggle — BNPL Credit Risk Dataset
+- Source: BNPL Credit Risk Dataset(Synthetic Dataset)
 
 ## Tools Used
 - Python (Pandas, NumPy, Matplotlib, Seaborn)
